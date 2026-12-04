@@ -64,7 +64,7 @@
         <h1>鸿签（MarkBook）隐私政策</h1>
         <p class="meta">生效日期：2026 年 12 月 4 日 · 版本 2.9</p>
 
-        <p>本政策适用于「鸿签」（应用包名 <code>cn.hongqian.markbook</code>）HarmonyOS 客户端与配套浏览器扩展，本应用由范祺玥独立开发并运营。鸿签不需要注册账号，也没有开发者服务器，你的数据不会发送给开发者。</p>
+        <p>本政策适用于「鸿签」（应用包名 <code>cn.hongqian.markbook</code>）HarmonyOS 客户端与配套浏览器扩展，由个人开发者独立开发并运营，联系方式见第九节。鸿签不需要注册账号，也没有开发者服务器，你的数据不会发送给开发者。</p>
 
         <h2>一、不收集的信息</h2>
         <ul>
@@ -96,7 +96,7 @@
           <li>振动（<code>ohos.permission.VIBRATE</code>）：操作反馈</li>
           <li>剪贴板读取（<code>ohos.permission.READ_PASTEBOARD</code>）：仅在你打开「新建书签」时读取一次，识别 http/https 网址并显示填入预览；内容只在本机临时处理，不保存、不上传、不写日志。首次使用时请求授权，拒绝后不再询问，仍可手动粘贴</li>
         </ul>
-        <p>扫码由你主动启动，系统可能按其流程使用相机或相册。浏览器扩展只申请 <code>bookmarks</code> 与 <code>storage</code> 权限，并在你测试连接或同步时申请对应 WebDAV 站点的访问权限。</p>
+        <p>扫码由你主动启动，系统可能按其流程使用相机或相册。浏览器扩展申请以下权限：<code>bookmarks</code>（读写书签）、<code>storage</code> 与 <code>unlimitedStorage</code>（在本机保存设置、同步状态与备份）、<code>alarms</code>（定时自动同步与检查云端改动）、<code>activeTab</code>（保存当前网页）、<code>tabs</code>（打开书签与设备接力发来的网页、把窗口标签页存为文件夹）、<code>tabGroups</code>（文件夹与标签组互转）；网址访问权限仅在你保存 WebDAV 设置时针对该地址申请，不访问其他网站。扩展不读取网页内容。</p>
 
         <h2>四、网络请求</h2>
         <ul>
